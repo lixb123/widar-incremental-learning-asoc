@@ -1,0 +1,59 @@
+{
+  "rows": {
+    "shape": [
+      491520,
+      19
+    ],
+    "dtype": "<f8",
+    "sha256": "501070c9e90e5a8c90efc309f11b2d7e2bb60fb0334383a7e930dc88d933570f"
+  },
+  "rotations": {
+    "shape": [
+      1536,
+      13
+    ],
+    "dtype": "<f8",
+    "sha256": "04e1ba75c602d18c6e6b2623481e4ce2eaf54510a662fe8af579f030b0b45f33"
+  },
+  "pairs": {
+    "shape": [
+      768,
+      14
+    ],
+    "dtype": "<i8",
+    "sha256": "532536b10c5da059b6a694adb8842421751c421ffa9d6d60599a7eb1574abf45"
+  },
+  "cm": {
+    "shape": [
+      16,
+      3,
+      3,
+      6,
+      6
+    ],
+    "dtype": "<i8",
+    "sha256": "8f9805de841247a18f9ca278065cf371bf1324974092963c9d8b484bdd7ed273"
+  },
+  "methods": {
+    "shape": [
+      16
+    ],
+    "dtype": "<U10",
+    "sha256": "7c3f6815cb24544c6eb73459e0aa119da6e2b1803e3da798960ba7829b6a5f9b"
+  },
+  "columns": {
+    "shape": [
+      19
+    ],
+    "dtype": "<U8",
+    "sha256": "2164cd9ef0a691b4cddae92c67d3911ab5dcc9cf09bf8a854888bac53f836428"
+  },
+  "calibration": {
+    "shape": [
+      192,
+      11
+    ],
+    "dtype": "<f8",
+    "sha256": "66c300ec040166e319e220034e574fe19b019dc62a0a5c0a40ae7b8e32a08681"
+  }
+}

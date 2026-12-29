@@ -1,0 +1,101 @@
+{
+  "names": [
+    "Frozen",
+    "FT",
+    "ER",
+    "DER++",
+    "Half",
+    "LwF",
+    "EWC",
+    "Joint",
+    "Confidence",
+    "A",
+    "B",
+    "AB",
+    "C",
+    "AC",
+    "BC",
+    "ABC"
+  ],
+  "seeds": [
+    51001,
+    51102,
+    51203,
+    51304,
+    51405,
+    51506,
+    51607,
+    51708,
+    51809,
+    51910,
+    52011,
+    52112,
+    52213,
+    52314,
+    52415,
+    52516,
+    52617,
+    52718,
+    52819,
+    52920,
+    53021,
+    53122,
+    53223,
+    53324,
+    53425,
+    53526,
+    53627,
+    53728,
+    53829,
+    53930,
+    54031,
+    54132,
+    54233,
+    54334,
+    54435,
+    54536,
+    54637,
+    54738,
+    54839,
+    54940,
+    55041,
+    55142,
+    55243,
+    55344,
+    55445,
+    55546,
+    55647,
+    55748
+  ],
+  "memory": [
+    [
+      24,
+      48
+    ],
+    [
+      12,
+      8
+    ],
+    [
+      48,
+      8
+    ]
+  ],
+  "primary": "ABC vs DER++ on 24 items, equal-weight sources, seeds, query rotations, arrival orders, conditions and domains",
+  "secondary": "all arms, old-domain forgetting, both arrival steps and late R2, 12/48 cache first eight seeds",
+  "folds": [
+    1,
+    2,
+    3
+  ],
+  "files": {
+    "input_sha.json": "51867c393aefbb7cb6ada271c24949a03e75d0e8b559cc22b8aecd1a062213cb",
+    "prep.py": "8f95010d4fe5d6dde85a534e273b920f5d27a5b42e8a8704f4ce120d0451f741",
+    "protocol.py": "97c9bdd6c8c4a1658d7535ff5bfcea7947fe8b397cb77f5ec7528bde323bc761",
+    "learner.py": "f06708d591ba0cf93e5b323628c11b89793ffa9b57a80f5ea0a09cf1cf735b1b",
+    "lock.py": "bbd129d14f17e3145bd3c3d581774b1124aa725baabc4dfa7183e81fad81945b",
+    "features1.npz": "ec589bfc8ef95943ecdca5ed9b7c9dc9b0304e58bcc8184984df32d7a6c6d815",
+    "features2.npz": "65c4d3d5909548287738c49179c622f351d6c43b04f2c9590602bea88928e6c8",
+    "features3.npz": "faffc5f9eef9624cdd6a35a1475893581bc6b851db93920f94a86817e277477f"
+  }
+}

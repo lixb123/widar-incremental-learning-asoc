@@ -1,0 +1,12 @@
+{
+  "../il_validation/index.npz": "97ef426a13bd5dba9f06da743cd17fe6de84c81ad0dbd8fd054e93c76ee23548",
+  "../csi-tgcn/results/fold1_graph.pt": "ddfe477e8664ec8b71cddabe22550b3f8a9e32de634bf72ff94cd82a18b5966c",
+  "../csi-tgcn/results/fold1.json": "2981efd6ad6610e54e97cfb3bf7fb23f636fd06d70c9bf507732c34503896466",
+  "../il_adaptive/z1.npy": "4b84ad04b85074e5f43ac83b43f0ee7210008ea0ec081315abff1748ee85e55e",
+  "../csi-tgcn/results/fold2_graph.pt": "7f27f7b273e98481a02a3b1c563084ef3690eb3d968687bc056752da73faa301",
+  "../csi-tgcn/results/fold2.json": "9e94fe4a5e66397133854587aff35705613382d1b81f8917d9d8b45d23d16516",
+  "../il_adaptive/z2.npy": "9a5c7f0b3848f271a2de5bb9e6449639cd834a434ab5f4754886413baeb38d81",
+  "../csi-tgcn/results/fold3_graph.pt": "4f90395838e2c443041da3bd35ef1eaee592ab7accdf98cfb82cc5b81689f92c",
+  "../csi-tgcn/results/fold3.json": "834d5b777a864367886bc002188e0c1788369e8b7c2a130fcb15c87f87147159",
+  "../il_adaptive/z3.npy": "a05a4a871da3ac7de256b443cc479d24862550924b0f9a496bce948d6e2c0f38"
+}

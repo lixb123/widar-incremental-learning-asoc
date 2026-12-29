@@ -1,0 +1,50 @@
+{
+  "rows": {
+    "shape": [
+      1105920,
+      19
+    ],
+    "dtype": "<f8",
+    "sha256": "6a03751de2f71d381f0344c59bdb9f101e8f779c078619216c2a4ad3f0b0123c"
+  },
+  "rotations": {
+    "shape": [
+      1536,
+      13
+    ],
+    "dtype": "<f8",
+    "sha256": "e7df5881b63b8522fb57bca0cbfcf37f464074ca8ada8cfcfc61fe74e5d87bd4"
+  },
+  "pairs": {
+    "shape": [
+      0
+    ],
+    "dtype": "<f8",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "cm": {
+    "shape": [
+      36,
+      3,
+      3,
+      6,
+      6
+    ],
+    "dtype": "<i8",
+    "sha256": "c29566ea8624c7281eee2c94ba249911f6c694a53ebdd5d0f85ff129cb9468a0"
+  },
+  "methods": {
+    "shape": [
+      36
+    ],
+    "dtype": "<U12",
+    "sha256": "5a04e1ae1f1e3d428dcbf5a78fd84f5570a7a842d807c13787aa4b67d4734f90"
+  },
+  "columns": {
+    "shape": [
+      19
+    ],
+    "dtype": "<U8",
+    "sha256": "2164cd9ef0a691b4cddae92c67d3911ab5dcc9cf09bf8a854888bac53f836428"
+  }
+}

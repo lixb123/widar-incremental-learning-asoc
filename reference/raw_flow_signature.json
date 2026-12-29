@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "shape": [
+      16,
+      2,
+      3,
+      4,
+      2,
+      6,
+      6
+    ],
+    "dtype": "<i8",
+    "sha256": "78d775fd58e6fbdf8563ab5b40f31220dba82102979ad1a7ae0f3b38ac935cd9"
+  },
+  "methods": {
+    "shape": [
+      16
+    ],
+    "dtype": "<U10",
+    "sha256": "7c3f6815cb24544c6eb73459e0aa119da6e2b1803e3da798960ba7829b6a5f9b"
+  }
+}

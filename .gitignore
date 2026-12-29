@@ -1,0 +1,11 @@
+# Never commit original recordings or private checkpoints
+*.dat
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.key
+*.pem
+.env
+.DS_Store
+__pycache__/
