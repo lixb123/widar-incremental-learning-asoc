@@ -22,4 +22,8 @@ The CSV and NPZ files in `results/` are derived evaluation outputs. They do not 
 
 ## Citation
 
-Please cite the associated manuscript after publication. This repository intentionally excludes the manuscript and its PDF.
+This repository is version `v1.0.0`, dated 2026-12-30. Cite the release as software and derived evaluation data. The machine-readable citation is in `CITATION.cff`.
+
+Release URL: https://github.com/lixb123/widar-incremental-learning-asoc/releases/tag/v1.0.0
+
+The repository intentionally excludes the manuscript and its PDF.
